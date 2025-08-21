@@ -102,38 +102,31 @@
 		<!Formulario><a name = "Cita">
 		<div>
 		<center><h1>Reserva tu cita</h1></center>
-		<form>	
-			<center>
-			<label style="font-size: 30"> Nombre: </label>
-  			<input type="text" placeholder="Escribe tu nombre aquí" 			size = 30 style="font-size: 20"> <br><br>
-			
-			<label style="font-size: 30">Direcion: </label>
-  			<input type="text" placeholder="Escribe tu Direccion aquí" 			size = 30 style="font-size: 20"> <br><br>
+		<form>
+  <label>Nombre:</label>
+  <input type="text" name="nombre" required><br><br>
 
-			<label style="font-size: 30">Teléfono: </label>
-  			<input type="text" placeholder="5555-5555" 					size = 30 style="font-size: 20"> <br><br>
-			
-			<label style="font-size: 30">Email: </label>
-  			<input type="text" 								placeholder="tucorreoelectronicoaqui@gmail.com" 				size = 30 style="font-size: 20"><br>
-			<ol> <label style = "color : gray"> No se aceptan 				mayusculas </label></ol>
-			<br>
-			
-			<label style="font-size: 30">Tipo de Consulta: </label>
-  			<select style="font-size: 20">
-				<option> Consulta de rutina </option>
-				<option> Emergencia </option>
-				<option> Exámenes médicos </option>
-				<option> Rayos X </option>
-				<option> Ultrasonido </option>
-			</select>
-			<br><br>
-			<input type="submit"><br><br><br>
-			<a href="#inicio">Ir a Inicio</a>
+  <label>Dirección:</label>
+  <input type="text" name="direccion" required><br><br>
 
-				
-		
-			</center>
-		</form>
+  <label>Teléfono:</label>
+  <input type="text" name="telefono" required><br><br>
+
+  <label>Email:</label>
+  <input type="email" name="email" required><br><br>
+
+  <label>Tipo de Consulta:</label>
+  <select name="consulta" required>
+    <option>Consulta de rutina</option>
+    <option>Emergencia</option>
+    <option>Exámenes médicos</option>
+    <option>Rayos X</option>
+    <option>Ultrasonido</option>
+  </select>
+  <br><br>
+  <input type="submit" value="Enviar">
+</form>
+
 		
 		</div>
 		
@@ -147,4 +140,5 @@
 		</center></div>
 
 	</body>
+
 </html>
